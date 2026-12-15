@@ -10,9 +10,9 @@ import { buildSeoMeta, buildCanonical, buildBreadcrumb } from "@/lib/seo";
 export const Route = createFileRoute("/services/")({
   head: () => ({
     meta: buildSeoMeta({
-      title: "Building Services Croydon — 10 Trades, One Team | ARZ",
+      title: "Building Services Croydon — 11 Trades, One Team | ARZ",
       description:
-        "Renovations, extensions, loft conversions, kitchens, bathrooms, plumbing, electrical, roofing, plastering, tiling and decorating across Croydon & South London.",
+        "Renovations, extensions, loft conversions, garage conversions, kitchens, bathrooms, plumbing, electrical, roofing, plastering, tiling and decorating across Croydon & South London.",
       path: "/services",
     }),
     links: buildCanonical("/services"),
@@ -26,8 +26,8 @@ function ServicesPage() {
     <>
       <PageHero
         eyebrow="What We Do"
-        title="10 Services. One Team. One Contract."
-        subtitle="House renovations, extensions, loft conversions, kitchens, bathrooms, plumbing, electrical, roofing, plastering and decorating — all managed by ARZ Construction from start to finish."
+        title="11 Services. One Team. One Contract."
+        subtitle="House renovations, extensions, loft conversions, garage conversions, kitchens, bathrooms, plumbing, electrical, roofing, plastering and decorating — all managed by ARZ Construction from start to finish."
         breadcrumb="Services"
       />
 

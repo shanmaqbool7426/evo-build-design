@@ -9,9 +9,9 @@ import { buildSeoMeta, buildCanonical, buildBreadcrumb } from "@/lib/seo";
 export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: buildSeoMeta({
-      title: "Loft & Extension Guides | Croydon Costs & Rules",
+      title: "Loft, Extension & Garage Guides | Costs, Rules & Planning",
       description:
-        "Free guides from Croydon builders: loft conversion costs in 2026, dormer vs hip-to-gable, party wall agreements and planning rules for South London homes.",
+        "Free guides from Croydon builders: loft conversion costs in 2026, dormer and hip-to-gable guides, planning permission rules, party wall agreements and garage conversion costs for South London and Surrey homes.",
       path: "/blog",
     }),
     links: buildCanonical("/blog"),
@@ -28,8 +28,8 @@ function BlogIndex() {
     <>
       <PageHero
         eyebrow="Guides & Advice"
-        title="Loft & Extension Guides for Croydon Homes"
-        subtitle="Straight answers from the builders doing the work — real prices, planning rules and practical advice for South London homeowners. No jargon, no sales pitch."
+        title="Loft, Extension & Garage Guides for Croydon & Surrey Homes"
+        subtitle="Straight answers from the builders doing the work — real prices, planning rules and practical advice for South London and Surrey homeowners. No jargon, no sales pitch."
         breadcrumb="Guides"
       />
 
