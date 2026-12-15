@@ -59,7 +59,7 @@ function AreasPage() {
           <Reveal delay={120}>
             <div className="mt-14">
               <h2 className="font-display text-2xl font-extrabold sm:text-3xl">
-                Loft Conversions in Surrey &amp; North Downs Towns
+                Loft &amp; Garage Conversions in Surrey &amp; North Downs Towns
               </h2>
               <p className="mt-3 max-w-2xl text-muted-foreground">
                 Dedicated pages for the towns we work in most, with local planning notes for

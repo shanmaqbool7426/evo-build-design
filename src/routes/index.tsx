@@ -52,6 +52,7 @@ const homeServiceOrder: { slug: string; title: string }[] = [
   { slug: "extensions", title: "House Extensions" },
   { slug: "loft-conversions", title: "Loft Conversions" },
   { slug: "house-renovations", title: "Full House Renovations" },
+  { slug: "garage-conversions", title: "Garage Conversions" },
   { slug: "kitchen-renovations", title: "Kitchen Renovations" },
   { slug: "bathroom-renovations", title: "Bathroom Renovations" },
   { slug: "roofing", title: "Roofing and Guttering" },
@@ -194,7 +195,7 @@ function Home() {
             <SectionHeading
               eyebrow="Main Services"
               title="Construction and Renovation Services in Croydon"
-              subtitle="Eight core services delivered under one contract, from the structure and roof through to the kitchen, bathroom and finish."
+              subtitle="Nine core services delivered under one contract, from the structure and roof through to the kitchen, bathroom and finish."
             />
           </Reveal>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

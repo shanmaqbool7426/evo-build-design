@@ -490,6 +490,44 @@ export const services: Service[] = [
       },
     ],
   },
+  {
+    slug: "garage-conversions",
+    number: "11",
+    title: "Garage Conversions",
+    metaTitle: "Garage Conversions Croydon & South London | ARZ Construction",
+    short: "Unused garages turned into bedrooms, offices, playrooms or utility space.",
+    description:
+      "We convert single, double and integral garages into warm, fully finished rooms — bedrooms, home offices, playrooms, utility rooms or gyms — handling insulation, flooring, electrics, plastering and any structural opening so the new space meets building regulations.",
+    metaDescription:
+      "Garage conversions in Croydon and South London — single, double and integral garages converted to bedrooms, offices and living space, with building regs sign-off. Free, itemised quotations.",
+    image: renovationImg,
+    highlights: [
+      "Single, double and integral garage conversions",
+      "Garage to bedroom, office, playroom or utility room",
+      "Insulated floors, walls and ceilings to current regulations",
+      "Structural openings and steelwork where needed",
+      "Electrics, heating, plastering and flooring",
+      "Building control sign-off and completion certificate",
+    ],
+    faqs: [
+      {
+        q: "How much does a garage conversion cost?",
+        a: "A single garage conversion typically runs £12,000–£20,000, and a double or integral garage £18,000–£35,000 depending on specification and whether an en-suite or structural opening is added. You receive an itemised written quotation after a free survey.",
+      },
+      {
+        q: "Do I need planning permission to convert a garage?",
+        a: "Usually not, if the garage is attached or integral and the conversion stays within the existing walls and roof. Conservation areas, Article 4 directions, flats and detached garages converted to separate accommodation can need an application — we check your address with the council before quoting.",
+      },
+      {
+        q: "Do I need building regulations approval for a garage conversion?",
+        a: "Yes, always. Thermal insulation, damp proofing, floor construction, ventilation, electrics and fire separation from the house all fall under building regulations, and you receive a completion certificate at the end — the document buyers' solicitors ask for.",
+      },
+      {
+        q: "How long does a garage conversion take?",
+        a: "Most single and double garage conversions take 4–8 weeks on site, depending on scope, drainage and the state of the existing floor and walls. Your written quotation includes an indicative programme.",
+      },
+    ],
+  },
 ];
 
 // ─── SEO Landing Pages ───────────────────────────────────────────────────────
@@ -1720,6 +1758,80 @@ export const seoLandingPages: SeoLandingPage[] = [
     relatedSlugs: ["loft-conversions", "bathroom-renovations", "house-renovations"],
     isTown: true,
     areaServed: ["Banstead", "Nork", "Tadworth", "Walton on the Hill", "Reigate & Banstead", "Surrey"],
+  },
+  {
+    slug: "garage-conversion-walton-on-thames",
+    title: "Garage Conversion Walton-on-Thames",
+    metaTitle: "Garage Conversion Walton-on-Thames KT12 | Single & Double Garages",
+    metaDescription:
+      "Garage conversions in Walton-on-Thames KT12 — single, double and integral garages turned into bedrooms, offices and living space, Elmbridge checks handled, free itemised quotation.",
+    localParagraphs: [
+      {
+        heading: "Single, Double and Integral Garages Across KT12",
+        text: "Walton's housing stock creates every kind of garage conversion. Terraces around the station and the High Street typically have a single garage that suits a home office, utility room or guest bedroom, while the 1930s semis towards Hersham and Oatlands more often have a double or integral garage — the best candidates for a larger room, an en-suite, or a living space that opens through to the house. We survey the existing floor, walls and door opening first, because what is already there decides the cost far more than the room you plan to put in it.",
+      },
+      {
+        heading: "Planning in Walton — Elmbridge Borough Council",
+        text: "Most attached and integral garage conversions fall within permitted development when the conversion stays inside the existing walls and roof and the garage door is replaced with a wall that matches the house. Oatlands and parts of the riverside sit in conservation areas, and some streets carry Article 4 directions that remove those rights; detached garages turned into separate accommodation and flats are also different. We check your exact address with Elmbridge before quoting and handle any application needed.",
+      },
+      {
+        heading: "The Commuter Maths",
+        text: "With Waterloo around 25 minutes away, usable square footage carries a clear premium in KT12 — and a garage conversion is usually the cheapest way to add it, well below the per-square-metre cost of a loft or an extension. It adds the room without the stamp duty, legal fees and moving costs of buying a bigger house, and it is finished dust-screened and fully certified at handover.",
+      },
+    ],
+    localAreas: ["Walton-on-Thames", "Hersham", "Oatlands", "Molesey", "Esher", "Cobham", "Weybridge", "Thames Ditton", "Sunbury", "Shepperton"],
+    pricing: [
+      { item: "Single garage conversion (bedroom or office)", range: "£12,000 – £20,000" },
+      { item: "Double or integral garage conversion", range: "£18,000 – £35,000" },
+      { item: "En-suite or shower room addition", range: "+£5,000 – £10,000" },
+      { item: "Structural steel opening", range: "£2,000 – £5,000 where needed" },
+      { item: "Building regs drawings & sign-off", range: "Included" },
+      { item: "Garage door removal & matched brickwork", range: "Included" },
+    ],
+    eyebrow: "Walton-on-Thames & Elmbridge, Surrey",
+    heroHeading: "Garage Conversion Walton-on-Thames",
+    heroSubtitle:
+      "Turn the garage into the room you actually need — bedroom, office or living space. Single, double and integral garage conversions across KT12 with Elmbridge checks handled.",
+    intro:
+      "Most garages in Walton-on-Thames are valuable storage at best and wasted space at worst. ARZ Construction converts single, double and integral garages across Walton, Hersham and Oatlands into warm, fully finished rooms — insulated to current regulations, signed off by building control, and finished to match the rest of the house.",
+    image: renovationImg,
+    highlights: [
+      "Single, double and integral garage conversions",
+      "Garage to bedroom, office, playroom or utility room",
+      "Insulated floors, walls and ceilings",
+      "Structural openings and steelwork where needed",
+      "Electrics, heating and plastering",
+      "Elmbridge planning checks and building control sign-off",
+    ],
+    faqs: [
+      {
+        q: "How much does a garage conversion cost in Walton-on-Thames?",
+        a: "A single garage conversion typically runs £12,000–£20,000, and a double or integral garage £18,000–£35,000 depending on specification. Adding an en-suite or shower room is usually +£5,000–£10,000. You receive an itemised written quotation after a free survey.",
+      },
+      {
+        q: "Do I need planning permission for a garage conversion in Walton-on-Thames?",
+        a: "Usually not, if the garage is attached or integral and the conversion stays within the existing walls and roof. Oatlands, parts of the riverside, conservation areas and Article 4 directions are the exceptions, as are flats and detached garages converted to separate accommodation. We check your exact address with Elmbridge Borough Council before quoting.",
+      },
+      {
+        q: "Can you convert a detached garage into a bedroom?",
+        a: "Yes — detached garages on larger KT12 plots can become a home office, guest bedroom or annexe space. The structure needs insulating, damp-proofing, heating and electrics to habitable standards, and building control sign-off is required. We confirm what the existing structure will support at the survey.",
+      },
+      {
+        q: "How long does a garage conversion take in Walton-on-Thames?",
+        a: "Most conversions take 4–8 weeks on site, depending on scope, drainage and the condition of the existing floor and walls. Your quotation includes an indicative programme with the building control inspections marked.",
+      },
+      {
+        q: "Will a garage conversion add value in Walton-on-Thames?",
+        a: "A well-finished conversion that creates genuine usable space — a bedroom, office or living room — adds value in a commuter town like KT12, and it is usually the cheapest way to add floor area compared with a loft or extension. We can talk through what the finished space is likely to be worth on your road during the survey.",
+      },
+      {
+        q: "Do you cover Hersham, Oatlands and Molesey?",
+        a: "Yes — we work across Walton-on-Thames, Hersham, Oatlands, Molesey, Esher, Cobham, Weybridge, Thames Ditton, Sunbury and Shepperton.",
+      },
+    ],
+    relatedSlugs: ["garage-conversions", "house-renovations", "extensions"],
+    isTown: true,
+    areaServed: ["Walton-on-Thames", "Hersham", "Oatlands", "Molesey", "Elmbridge", "Surrey"],
   },
 ];
 
